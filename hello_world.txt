@@ -1,1 +1,2 @@
-Hi Odin, I am Adam
+Hi Odin, I am Adam.
+This is for my next commit where I can test git commit and it gives me the text editor
