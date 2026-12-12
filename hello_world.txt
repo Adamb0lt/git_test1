@@ -1,2 +1,4 @@
 Hi Odin, I am Adam.
 This is for my next commit where I can test git commit and it gives me the text editor
+
+This is to demonstrate how commits work
